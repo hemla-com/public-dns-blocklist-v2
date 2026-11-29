@@ -5555,7 +5555,6 @@ analytics.bitchute.com
 analytics.bitrix.info
 analytics.blackboard.com
 analytics.bleacherreport.com
-analytics.blue
 analytics.boing.es
 analytics.bolavip.com
 analytics.bomiv.com
@@ -7525,6 +7524,7 @@ athlete.uninterrupted.com
 ati-a1.946d001b783803c1.xhst.bbci.co.uk
 ati.sazka.cz
 aticti.actonservice.com
+atiteasexam.quantresear.ch
 atl-b24-link.ip.twelve99.net.iberostar.com
 atlantablackstar.black.news
 atlanticlabequipment.actonservice.com
@@ -7664,6 +7664,7 @@ awowwo.forever21.com
 awrgkd.1000farmacie.it
 aws-br-cdn.kwai.net.iberostar.com
 aws-br-pic.kwai.net.iberostar.com
+awsexam.quantresear.ch
 awssgp0-files.fds.api.xiaomi.com
 awsusor0-cdn.fds-ssl.api.xiaomi.com
 awuapj.landwatch.com
@@ -8504,6 +8505,7 @@ branch-test.tbal.io
 branch-tradie.hipages.com.au
 branch-uutisvahti.yle.fi
 branch-ylefi.yle.fi
+branch.365soup.bibsolution.net
 branch.agmt.it
 branch.appryse.com
 branch.att.llabs.io
@@ -9304,6 +9306,7 @@ cf.api.instant.one
 cf.campagnes-france.com
 cf.overblog.com
 cfa.fidelity.com
+cfaexam.quantresear.ch
 cfapi.upstackdata.io
 cfb.8it.me
 cfpwood.actonservice.com
@@ -9431,6 +9434,7 @@ ciszhp.gesundheitsfrage.net
 ciszhp.motorradfrage.net
 citizensactive.com
 citizensclimate.actonservice.com
+citizenship.quantresear.ch
 citrixanalyticseh-alias.servicebus.windows.net
 citrixanalyticseh.servicebus.windows.net
 citrixanalyticseh2-alias.servicebus.windows.net
@@ -10794,6 +10798,7 @@ cs42.pikabu.ru
 cs43.pikabu.ru
 csalhh.okay.cz
 csbmey.viherpeukalot.fi
+cscsexam.quantresear.ch
 cse.avlyun.sec.miui.com
 cse3.chausport.com
 csghyg.reginaclinic.jp
@@ -13838,6 +13843,7 @@ emq.xmpush.xiaomi.com
 emrdnt.sumaity.com
 ems-a8net-tracking.easy-myshop.jp
 ems.youku.com
+emsexam.quantresear.ch
 emzorz.allergybuyersclub.com
 en-gb.siemensplmevents.com
 en-sg.siemensplmevents.com
@@ -15243,7 +15249,6 @@ frdoki.nailcolor.work
 frdoki.selftanning.work
 frdoki.studioglass.work
 frdoki.woodblock.work
-freakywacko.com
 freedomgrail.com
 freezingbuilding.com
 frenchgerleman.actonservice.com
@@ -16718,7 +16723,6 @@ harborcaption.com
 harborcontrol.com
 harborcub.com
 hardinet.actonservice.com
-hardsixhockey.net
 harlan.actonservice.com
 harman.epoise.com
 harmantest.epoise.com
@@ -26360,6 +26364,7 @@ ncbabz.hometogo.co.uk
 ncc.nip-col.jp
 nccaf.ncc-mens.com
 nccer.actonservice.com
+nceexam.quantresear.ch
 nct.ui-portal.de
 nctrk.abmail.com.br
 ncvsbz.bonds.com.au
@@ -26701,6 +26706,7 @@ nplden.legionathletics.com
 npr.black.news
 nprkvj.mall.sk
 npsopu.clearly.ca
+npteptptaexam.quantresear.ch
 nptkpt.vangraaf.com
 npvbjv.yourroom.ru
 nqacsh.boosted.dk
@@ -27830,6 +27836,7 @@ paqqlk.motatos.de
 parallax.askmediagroup.com
 parallel6.actonservice.com
 parallelbulb.com
+paramedicexam.quantresear.ch
 parchedsofa.com
 pardko.pricerunner.com
 parentapp.byjus.com
@@ -28061,6 +28068,7 @@ phhjak.frame-store.com
 philadelphia-content.cresa.com
 phinnk.airtrip.jp
 phionline.actonservice.com
+phlebotomyexam.quantresear.ch
 phoenix-content.cresa.com
 phoenix.thexlife.co
 phonecup.com
@@ -42521,7 +42529,6 @@ triumph.actonservice.com
 triumphbull.com
 trjs2.mediafin.be
 trk-branch.balinea.com
-trk-brevinate.com
 trk.a-dsp.com
 trk.adbutter.net
 trk.admmontreal.com
@@ -44248,6 +44255,7 @@ vstats.me
 vstelemetry.trafficmanager.net
 vt.mak.com
 vtffnz.blindsdirect.co.uk
+vtneexam.quantresear.ch
 vtodss.livenation.com
 vtrk.dv.tech
 vtrtl.de
