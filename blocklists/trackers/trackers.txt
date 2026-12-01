@@ -11096,7 +11096,6 @@ d.lilstts.com
 d.m-net.de
 d.mail.levi.com
 d.nativendo.de
-d.omsnative.de
 d.rp-online.de
 d.santemagazine.fr
 d.shareaholic.com
@@ -28172,6 +28171,7 @@ pixel.cpex.cz
 pixel.dashfi.dev
 pixel.driveniq.com
 pixel.dugwood.com
+pixel.embed.su
 pixel.europapress.net
 pixel.facebook.com
 pixel.fohr.co
@@ -31389,6 +31389,7 @@ secure.enterpriseforesight247.com
 secure.enterpriseintelligence-24.com
 secure.enterprisingconsortium.com
 secure.enterprisingoperation-7.com
+secure.etym6cero.com
 secure.fear7calk.com
 secure.feed5baby.com
 secure.feed5mown.com
