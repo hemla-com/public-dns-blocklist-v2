@@ -10630,6 +10630,7 @@ counter.cnw.cz
 counter.cropvid.com
 counter.darkreader.app
 counter.drom.ru
+counter.hackers.lv
 counter.hyipexplorer.com
 counter.insales.ru
 counter.jdi5.com
@@ -10675,6 +10676,7 @@ cp.cp.twendee.jp
 cp.deltadentalwa.com
 cp.filext.com
 cp.ir-central.irco.com
+cp.official-coupons.com
 cp.official-deals.co.uk
 cp.phiilu.com
 cp.rootielearning.com
@@ -11096,6 +11098,7 @@ d.lilstts.com
 d.m-net.de
 d.mail.levi.com
 d.nativendo.de
+d.omsnative.de
 d.rp-online.de
 d.santemagazine.fr
 d.shareaholic.com
@@ -14327,6 +14330,7 @@ eventcollector.mcf-prod.a.intuit.com
 eventexistence.com
 eventgateway.soundcloud.com
 eventlog.chatlead.com
+eventlog.inspsearchapi.com
 eventlog.jackpot.de
 eventos.abastur.com
 eventos.cihac.com
@@ -16222,6 +16226,7 @@ go.peppermarketing.com.au
 go.petmire.com
 go.petrelocation.com
 go.pgx.com
+go.pheasant.com
 go.phhlending.com
 go.piccolo.mobi
 go.picsart.com
@@ -25639,6 +25644,7 @@ mexico.balluff.com
 meylercapital.actonservice.com
 meypeg.videdressing.com
 mfamcw.sodexobeneficios.com.br
+mfd.myfirstdressing.com
 mff.messefrankfurt.com
 mfmkkv.sorgenia.it
 mfrmls.actonservice.com
@@ -31821,6 +31827,7 @@ sellerapp.musely.com
 selphiu.com
 selvi.viessmann.com.tr
 sem.tkc-biyou.jp
+send.merit.me
 send.preply.com
 sendgrid.employeelinkapp.com
 sendinblast.com
@@ -38552,6 +38559,7 @@ t.12thman.com
 t.2x.nz
 t.360.audion.fm
 t.360playvid.info
+t.91syun.com
 t.9gag.com
 t.a3cloud.net
 t.actemra.com
@@ -45965,6 +45973,7 @@ ybzcmz.momoshop.com.tw
 ycembr.net-a-porter.com
 ychqww.aboutyou.lv
 ycjhuh.stripe-club.com
+yctjw54slxrwwlh.trybawaryjny.pl
 ydbcct.nikigolf.jp
 ydbeuq.superpharm.pl
 ydccky.direnc.net
