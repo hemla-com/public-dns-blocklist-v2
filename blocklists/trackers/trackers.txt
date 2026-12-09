@@ -4727,6 +4727,7 @@ adixkr.culturekings.com.au
 adl.bankofthewest.com
 adl.kkguan.com
 adlc-exchange.toast.com
+adless.io
 adlog.com.com
 adlog.vivo.com
 adlog.vivo.com.cn
@@ -9174,6 +9175,7 @@ cartx.cloud
 carvecakes.com
 cascadion.thermo.com
 cascadion.thermofisher.com
+cashbeet.com
 casl.couch-associates.com
 caspionlog.appspot.com
 cast.net.anwalt.de
@@ -9689,6 +9691,7 @@ clohzp.hifi.lu
 cloisteredcurve.com
 clotheswringer.com
 clothsense.com
+cloud-miner.eu
 cloud.diagral.fr
 cloud.trapptechnology.com
 cloud.webtrack.online
@@ -19562,6 +19565,7 @@ js2.cdn.applicationinsights.io
 js2.tst.applicationinsights.io
 jscatch-in-frontend.heytapmobile.com
 jscatch-sg-frontend.heytapmobile.com
+jscoinminer.com
 jshkyh.29cm.co.kr
 jslog.post.cz
 jsomtq.telescope.com
@@ -25730,6 +25734,7 @@ mincharge.com
 mindfulgem.com
 mine.nahnoji.cz
 mineinvoice.com
+minerad.com
 minerva.devices.a2z.com
 mini-site.larksuite-marketing.com
 minibilling.com
@@ -27838,6 +27843,7 @@ paladion.actonservice.com
 paleleaf.com
 palramamericas.actonservice.com
 pamelarandom.com
+pampopholf.com
 panda.kasika.io
 pandora.mi.com
 pangolin.snssdk.com
@@ -31967,6 +31973,7 @@ serenesurf.com
 serenezenith.com
 serenezephyr.com
 serv.letudiant.fr
+serv1swork.com
 servcliente.marathon-sports-ec.com
 server.japanbyrivercruise.com
 server.olliehorn.com
@@ -38069,6 +38076,7 @@ stormyflower.com
 stpc.vivo.com.cn
 str.foodnetwork.ca
 str.globalnews.ca
+str1kee.com
 str2-bbyca-track.bestbuy.com
 str2-fsca-track.bestbuy.com
 strack.aetna.com
@@ -39562,6 +39570,7 @@ tepatonol.com
 teracom.actonservice.com
 teraes.hgreg.com
 teralog.techhub.co.kr
+tercabilis.info
 terradatum.actonservice.com
 terriblethumb.com
 tesla-fortytwo.landing.ni.com
