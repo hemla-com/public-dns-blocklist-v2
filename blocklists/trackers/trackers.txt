@@ -6367,6 +6367,7 @@ app.activityhero.com
 app.advertisingsolutions.att-mail.com
 app.aksent.ai
 app.albrt.co
+app.allyos.com
 app.almosafer.com
 app.almutawapharmacies.com
 app.ammanmart.com
@@ -6536,6 +6537,7 @@ app.fabulousfox.com
 app.fans.wolveslynx.com
 app.fashalot.com
 app.favorited.com
+app.feedacat.com
 app.feedadog.com
 app.fightingillini.com
 app.fightingirish.com
@@ -6662,6 +6664,7 @@ app.hirenodes.com
 app.hocngoainguhieuqua.com
 app.hokiesports.com
 app.holdstation.com
+app.homelocatorapp.com
 app.homoola.com
 app.hornettickets.csus.edu
 app.hotdoc.com.au
@@ -6867,6 +6870,7 @@ app.payments.53.com
 app.payomatic.com
 app.payon.mn
 app.pbr.com
+app.pdf.ac
 app.pennathletics.com
 app.pethoops.com
 app.pickwin.net
@@ -7019,6 +7023,7 @@ app.thedealerapp.co.uk
 app.thefishercenter.com
 app.themaven.net
 app.thestaxapp.com
+app.thetimes.link
 app.thetriviabar.com
 app.thexlife.co
 app.thisiscleveland.com
@@ -7151,6 +7156,7 @@ applink.designengineapp.com
 applink.discuss.com.hk
 applink.eventable.com
 applink.flipboard.com
+applink.fun88906.com
 applink.get-a-way.com
 applink.getbambu.com
 applink.getconfide.com
@@ -8509,8 +8515,10 @@ branch-sandbox.thekono.com
 branch-sl-qc.trycircle.com
 branch-stage.jisp.com
 branch-test.locationlabs.com
+branch-test.rejuvenan.com
 branch-test.step.com
 branch-test.tbal.io
+branch-titan.rejuvenan.com
 branch-tradie.hipages.com.au
 branch-uutisvahti.yle.fi
 branch-ylefi.yle.fi
@@ -8620,6 +8628,7 @@ brbristoltruckrentals.eccocar.com
 brc-visio-telemetry.officeapps.live.com
 brc.aigrammar.net
 brc.emails.rakuten.com
+brc.englishdict.cc
 brc.englishtimes.cc
 brc.hellotalk.com
 brc.languageclass.cc
@@ -11987,6 +11996,7 @@ deeplink.api-sandbox.notarycam.com
 deeplink.app.notarycam.com
 deeplink.aspiration.com
 deeplink.autotrader.com.au
+deeplink.dashnow.my
 deeplink.estheticon.com
 deeplink.gocover.co.za
 deeplink.goodmeasures.com
@@ -12475,6 +12485,7 @@ dispatchunique.com
 dispeldesign.com
 displaymaxmerchandising.actonservice.com
 distantflame.com
+distiller.kano.link
 distillery.wistia.com
 distilltable.com
 distribution.provenpharma.com
@@ -14802,6 +14813,7 @@ fetch.gethuan.com
 feuqzl.woolrich.com
 fewjuice.com
 fewkittens.com
+ff.pdf.ac
 ffbbbdc6d3c353211fe2ba39c9f744cd.com
 ffc-excel-telemetry.officeapps.live.com
 ffc-word-telemetry.officeapps.live.com
@@ -15430,6 +15442,7 @@ g1782759016.co
 g1980843350.co
 g1be.swisslife-direct.fr
 g1thub.com
+g2048.rgluk.com
 g2575096355.co
 g2insights-cdn.azureedge.net
 g4p.redtram.com
@@ -15722,6 +15735,7 @@ get.yellw.co
 get.yugengamers.com
 getapp.eltiempo.es
 getapp.joinleaf.com
+getapp.keepy.me
 getapp.marinemax.com
 getapp.myhappyforce.com
 getapp.priceza.com
@@ -15965,6 +15979,7 @@ go.cardless.com
 go.cargotec.com
 go.carlisleft.com
 go.carrefourclub.co.il
+go.cb-w.com
 go.century21.fr
 go.cf.labanquepostale.fr
 go.channel.io
@@ -16216,6 +16231,7 @@ go.onecart.co.za
 go.onefc.com
 go.ortholive.com
 go.ovsoftware.nl
+go.palpita.net
 go.panda-click.com
 go.panda.sa
 go.pardot.com
@@ -18999,6 +19015,7 @@ inspire.changehealthcare.com
 inspire.ubmfashion.com
 inspirebees.com
 instagram.xx.fbcdn.net.iberostar.com
+install.ibeor.com
 install.mushroomgui.de
 install.orderwork.online
 install.ottoradio.com
@@ -19490,6 +19507,7 @@ join.kloaked.app
 join.lapse.app
 join.listmakerapp.com
 join.magicfashionevents.com
+join.motion-app.com
 join.myfashionevents.com
 join.newtrina.com
 join.opencare.com
@@ -20006,6 +20024,7 @@ l.paroledemamans.com
 l.player.ooyala.com
 l.pleinevie.fr
 l.post2b.com
+l.prk.bz
 l.psychologies.com
 l.redcross.or.ke
 l.rovo.co
@@ -20016,6 +20035,7 @@ l.sportauto.fr
 l.sports.fr
 l.sqrrl.in
 l.support.canva.com
+l.supremapoker.net
 l.t.domain.com.au
 l.telestar.fr
 l.thumbtack.com
@@ -20359,6 +20379,7 @@ link.afterpay.com
 link.ag.fan
 link.aioremote.net
 link.aira.io
+link.airfarm.io
 link.alan.com
 link.alerts.busuu.app
 link.allyapp.com
@@ -20617,6 +20638,7 @@ link.kitchnrock.com
 link.kofiz.ru
 link.kogan.com
 link.kulina.id
+link.lcdg.io
 link.lead-out-app-staging.specialized.com
 link.lead-out-app.specialized.com
 link.legapass.com
@@ -20848,6 +20870,7 @@ link.thue.do
 link.tigerhall.com
 link.tigerhall.isdemo.se
 link.tillfinancial.io
+link.togaapp.com
 link.tomoloyalty.com
 link.tomoloyaltysg.com
 link.touchtunes.com
@@ -20880,6 +20903,7 @@ link.victoriatheapp.com
 link.viivio.io
 link.viska.com
 link.voiapp.io
+link.volt.app
 link.vozzi.app
 link.wagerlab.app
 link.wait.nl
@@ -22384,7 +22408,6 @@ marketing.challengemyteam.co.uk
 marketing.championsales.com
 marketing.chancefinancialgroup.com
 marketing.charityfirst.com
-marketing.charliebaggsinc.com
 marketing.chemometec.com
 marketing.cheyenne.org
 marketing.choosechicago.com
@@ -25942,6 +25965,7 @@ mobileads.msn.com
 mobileleads.msn.com
 mobiletest.aspensnowmass.com
 mobilize.tupinambaenergia.com.br
+mobwars-alternate.kano.link
 mobwars.kano.link
 modifiedchaos.com
 modularmental.com
@@ -27904,6 +27928,7 @@ pay.truemoney.me
 paydashboard.actonservice.com
 payments.acutx.org
 payments.americanexpress.co.uk
+paymentslink.dropp.cc
 paynewest.actonservice.com
 payqjd.subito.it
 payroll.smartsalary.com.au
@@ -28157,6 +28182,7 @@ piquantmeadow.com
 piquantpigs.com
 piquantprice.com
 piquantvortex.com
+pirateclan-alternate.kano.link
 pirateclan.kano.link
 pirounakia.openapp.link
 pitapan.openapp.link
@@ -39277,7 +39303,6 @@ target.qvc.de
 target.qvcuk.com
 target.ram.com
 target.ramtrucks.com
-target.retail-week.com
 target.roger.ai
 target.sanitas.com
 target.securemaxxia.com.au
@@ -39595,6 +39620,7 @@ test-link.rmbr.in
 test-link.stabilitas.io
 test-link.touchsurgery.com
 test-link.tradle.io
+test-link.volt.app
 test-links.cpgdata.com
 test-links.dipdip.com
 test-links.yelsa.app
@@ -43129,6 +43155,7 @@ uarrdg.landsofamerica.com
 uasmdd.icaniwill.no
 uat-client.belairdirect.com
 uat-client.intact.ca
+uat-client.nbc-insurance.ca
 uat-link.covve.com
 uat-scanner-link.covve.com
 uat.enterprises.proximus.com
@@ -46418,6 +46445,7 @@ znrttr.jaypore.com
 zodalt.com
 zodhqv.peterson.fr
 zodxgk.lecoqsportif.com
+zombieslayer-alternate.kano.link
 zombieslayer.kano.link
 zonegroove.com
 zonewedgeshaft.com
