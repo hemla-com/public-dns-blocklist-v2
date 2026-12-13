@@ -12236,7 +12236,6 @@ dig.lianjia.com
 dig.ultimedia.com
 digestiondrawer.com
 digi-ping.com
-digicard.jollyhires.com
 digistat.westjet.com
 digistats.westjet.com
 digital-engineering.de
@@ -18312,7 +18311,6 @@ info.dowjones.com
 info.drawingboard.com
 info.duprelogistics.com
 info.dynamictechservices.com
-info.e-tabs.com
 info.e.royalmail.com
 info.eagleinvsys.com
 info.easealert.com
