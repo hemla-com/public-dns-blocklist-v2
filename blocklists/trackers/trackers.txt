@@ -5254,6 +5254,7 @@ alb.reddit.com
 albanychicago.advancedtech.com
 album-cn01a.ocloud.heytapmobi.com
 album-sg01a.ocloud.heytapmobi.com
+alchemyjewels.com
 ald.aldautomotive.be
 alereinc.actonservice.com
 aleroninc.actonservice.com
@@ -5521,6 +5522,7 @@ analytics-ttp2.tiktokw.eu.ttdns3.com
 analytics-ttp2.us.tiktok.com
 analytics-ttp2.us.tiktok.com.edgesuite.net
 analytics-useast2a.tiktok.com
+analytics-v2.eip.telegraph.co.uk
 analytics-v6.tiktok.com
 analytics-v6.tiktok.com.edgesuite.net
 analytics-v6.tiktok.com.ttdns2.com
@@ -6255,6 +6257,7 @@ apcinfo.vertexstandard.com
 ape-tagit.timeinc.net
 apeagle.io
 apenterprise.io
+apeorganics.com
 aperio.leicabiosystems.com
 apfbrk.butorline.hu
 apharponloun.com
@@ -8167,6 +8170,7 @@ berserkhydrant.com
 bersondeanstevens.actonservice.com
 bestboundary.com
 bestbuy.actonservice.com
+bestcaradvice.com
 bestclimbers.net
 bestcoffeemachine.net
 bestill.help.no
@@ -8251,6 +8255,7 @@ bigdata.ssp.samsung.com
 bigfishapparel.com
 biggerbling.com
 bighornbasin.net
+bigpawdesigns.com
 bigpicframing.com
 bigwetbrush.com
 bigworldfashion.com
@@ -8738,6 +8743,7 @@ brotherslocket.com
 brownboxgroup.com
 browndogmanor.com
 brownmouse.net
+browsecasts.com
 browser-api-au.heytapmobile.com
 browser-api-br.heytapmobile.com
 browser-api-fr.heytapmobile.com
@@ -10844,6 +10850,7 @@ cruntn.receno.com
 crvayw.kagunosato.com
 crwdcntrl.net
 cryo.socialblade.com
+cryptcal.com
 crypticgenius.com
 crypto-dsf-fr.allawnos.com
 crypto-dsf-in.allawnos.com
@@ -10964,6 +10971,7 @@ culturedcamera.com
 culturedfeather.com
 cumbersomecarpenter.com
 cupid.ptqy.gitv.tv
+cuppadoodle.com
 cups.republicoftea.com
 curated.fieldtest.cc
 curatedtea.com
@@ -11339,6 +11347,7 @@ dap.hindustantimes.com
 dapperdiscussion.com
 darkartsyoga.com
 darklinear.net
+darkmeteor.com
 darngavel.com
 dart.onjoyri.de
 dash.getsitecontrol.com
@@ -12118,6 +12127,7 @@ delete.atea.fi
 deleteme.intuit.com
 delicatecascade.com
 deliciousducks.com
+deliciousrev.com
 delikoko.openapp.link
 delivery.email-pepipost.branch.rocks
 delivery.lululemon.com
@@ -12155,6 +12165,7 @@ dessertwhiskey.com
 desuscripcion.phg.palladiumhotelgroup.com
 detailedgovernment.com
 detailedkitten.com
+detailmgr.com
 details.pella.com
 detectdinner.com
 detectdiscovery.com
@@ -12842,6 +12853,7 @@ dragate-sg.dc.oppomobile.com
 dragate.dc.oppomobile.com
 dragcal.com
 dragonbats.com
+dragonlace.net
 dragontamer.net
 drainpaste.com
 dramajib.com
@@ -15378,7 +15390,6 @@ friedone.com
 friendlycrayon.com
 friendlyfold.com
 friends.hyll.com
-frog.editorx.com
 frog.yuanfudao.com
 frogator.com
 froglytics.eventfrog.ch
@@ -15767,6 +15778,7 @@ get.loopmobility.co
 get.lu.gg
 get.mastersapp.com
 get.medifi.com
+get.megastarfinancial.com
 get.miso.kr
 get.mistplay.com
 get.mndbdy.ly
@@ -37889,6 +37901,7 @@ stats.multiplelenses.com
 stats.multiply.cloud
 stats.musicuniverse.education
 stats.myherocard.com
+stats.myibtimes.com
 stats.napaconnect.ca
 stats.navedislam.com
 stats.nddmed.com
