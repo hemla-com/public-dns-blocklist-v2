@@ -7517,7 +7517,6 @@ asxxlo.interflora.es
 async-px-eu.dynamicyield.com
 async-px.dynamicyield.com
 at-ad-lgsmartad-com.aws-prd.net
-at-beta.amazon-adsystem.com
 at-cddc.actu-juridique.fr
 at-cdn.swisscom.ch
 at-ecomm.levi.com
@@ -24223,7 +24222,6 @@ measure.office.com.homeonair.net
 measure.office.net
 measure.office.net.edgesuite.net
 measure.office.net.homeonair.net
-measure.office.net.intern.schreinereistumpf.de
 measure.office.net.wifi.microdoc.com
 measure.refinery89.com
 measureadv.com
@@ -27148,7 +27146,6 @@ o1ych4jb.com
 o2.ikontwerpflyers.nl
 o2de.mno.link
 o2o.api.xiaomi.com
-o365diagtelemetry.trafficmanager.net
 o398.trumbulltimes.com
 o3gxzoewxl1x.cp.zomro.com
 o68c.sfr.fr
@@ -27962,7 +27959,6 @@ p.placed.com
 p.pmu.fr
 p.ryanhalliday.com
 p.sa7eer.com
-p.sec.miui.com
 p.skimresources.com
 p.spotidownloader.com
 p.teamily.ai
@@ -30349,7 +30345,6 @@ rtlog16-normal-useast5.tiktokv.us
 rtlog16-normal-useast8.tiktokv.us
 rtlog16-normal-useast8.us.tiktokv.com
 rtlog16-normal-useastred.tiktokv.eu
-rtlog16-normal-useastred.tiktokv.eu.intern.schreinereistumpf.de
 rtlog16-normal-zr-alisg.tiktokv.com
 rtlog16-normal-zr-useast1a.tiktokv.com
 rtlog16-normal-zr.tiktokv.com
