@@ -5385,6 +5385,7 @@ ampltd.medal.tv
 ampltd.top.gg
 ampltd2.medal.tv
 ampscamp.net
+ams-howl.api.intl.miui.com
 ams.lelong.com.my
 ams.oraclecloud.com
 amspbs.com
@@ -6277,6 +6278,7 @@ api-id.theme.heytapmobi.com
 api-id.theme.heytapmobile.com
 api-js.mixpanel.com
 api-metric.gosweb.gosuslugi.ru
+api-partners.kindred.co
 api-rec.stellar.intl.miui.com
 api-visitor-analytics.intercom.com
 api-websystems.landing.ni.com
@@ -6313,6 +6315,7 @@ api.micloud.xiaomi.net
 api.mintbrs.intl.miui.com
 api.miui.security.xiaomi.com
 api.muc.intl.miui.com
+api.newsfeed.intl.miui.com
 api.runestone.samsung.com
 api.ryanyao.design
 api.sae.systems
@@ -14606,6 +14609,7 @@ events.turbosquid.com
 events.ubembed.com
 events.verifymy.io
 events.verticurl.com
+events.viuing.io
 events.whisk.com
 events.yourcx.io
 events2.www.edenfantasys.com
@@ -18324,6 +18328,7 @@ incompetentjoke.com
 inconclusiveaction.com
 incs.get-go.com
 incs.marketdistrict.com
+ind-howl.api.intl.miui.com
 independence.americanportfolios.com
 india.miui.com
 indieskills.com
@@ -19915,6 +19920,8 @@ kabokc.webuy.com
 kaden.netoff.co.jp
 kadlec.psjhealth.org
 kaebyy.autouncle.se
+kaikai-now.eu.cosmose.co
+kaikai-now.sg.cosmose.co
 kaladyaudiology.ericksonbuilt.com
 kallerupstone.viessmann.dk
 kalstats.kaltura.com
@@ -21634,6 +21641,7 @@ log.hypebeast.com
 log.idnes.cz
 log.kinolights.com
 log.klook.com
+log.lscreenc.com
 log.m.sm.cn
 log.mediacategory.com
 log.mgtv.com
@@ -26069,8 +26077,6 @@ mitself.net
 mitt.3.se
 mitt3.3.se
 mittencattle.com
-miui-l7-data-other-c3.pt.miui.com
-miui-l7-data-other.pt.miui.com
 miui.net
 mix-omniture.rbs.com
 mixomniture.rbs.com
@@ -26320,6 +26326,7 @@ mortgage.equifax.com
 mortgage.inform.equifax.com
 mortgage.leads360.com
 mortgage.velocify.com
+mos-howl.api.intl.miui.com
 mostdishy.com
 mosvnx.livup.com.br
 motion.kollmorgen.com
@@ -32442,6 +32449,7 @@ sgm-w.jd.com
 sgmntfy.com
 sgms.greatschools.org
 sgp-api.xmpush.global.xiaomi.com
+sgp-howl.api.intl.miui.com
 sgsb.aba.com
 sgstats.com
 sgtm.cmoa.jp
@@ -38533,6 +38541,7 @@ strawburn.com
 strawroute.com
 stream-log.dditscdn.com
 stream.corporatefinanceinstitute.com
+stream.feedcoopapi.com
 stream.snssdk.com
 streams.cablecar.sph.com.sg
 streamstats.prd.dlive.tv
